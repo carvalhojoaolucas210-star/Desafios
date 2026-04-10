@@ -1,0 +1,9 @@
+=== Relatório de Folha de Pagamento ===
+Nome: Rafale
+Tipo: CLT
+Salário Bruto: R$ 2000.00
+Desconto INSS: R$ 160.00
+Desconto IRRF: R$ 0.00
+Salário Líquido: R$ 1840.00
+------------------------------
+Total pago pela empresa: R$ 1840.00
